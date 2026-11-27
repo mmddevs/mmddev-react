@@ -2,7 +2,7 @@
 
 > Legacy creative developer portfolio of MMD.Dev, crafted with React 19, Vite, TypeScript & GSAP.
 
-## 🛠 Technologies & Tools Used
+## Technologies & Tools Used
 
 - **React**
 - **TypeScript**
@@ -14,3 +14,10 @@
 - **react-i18next** (Bilingual Internationalization)
 - **Lucide React & React Icons**
 - **CSS3 / HTML5** (Modern UI/UX Design, Responsive)
+
+---
+
+## Preview
+
+![MMD.Dev Preview](public/preview.png)
+
