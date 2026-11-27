@@ -1,4 +1,4 @@
-# MMD.Dev (React Version) - Mouhamed Mourtada Dicko
+# MMD.Dev - Mouhamed Mourtada Dicko
 
 > Legacy creative developer portfolio of MMD.Dev, crafted with React 19, Vite, TypeScript & GSAP.
 
